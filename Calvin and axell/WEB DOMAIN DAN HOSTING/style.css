@@ -1,0 +1,45 @@
+/* Mengatur gaya umum */
+body {
+    font-family: sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background-color: #007bff;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    margin: 0;
+}
+
+/* Mengatur gaya untuk setiap bagian konten */
+section {
+    padding: 20px;
+    margin: 10px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+/* Mengatur gambar */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block; /* agar gambar berada di tengah dengan margin otomatis */
+    margin: 15px auto; /* memberi jarak atas/bawah dan memusatkan gambar */
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+/* Mengatur footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #333;
+    color: white;
+    margin-top: 20px;
+}
